@@ -5,12 +5,12 @@ slug: 342-prostoy-sposob-ne-zakhlamlyat-dom-instruktsiyami
 summary: "Когда покупаю новую технику, коробки обычно сразу выбрасываю. А вот инструкции сохранял."
 tags:
   - лайфхаки
-telegram: "https://t.me/c/1697479693/272"
+telegram: "https://t.me/tarmolov_work/272"
 tracker: "BLOG-342"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/272)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/272)
 {{< /alert >}}
 
 ![image.png](feature.png)

@@ -5,12 +5,12 @@ slug: 328-pochemu-mashinki-ne-edut-na-sputnikakh
 summary: "Сейчас уже всем привычно, что в Яндекс Картах можно включить спутниковый слой. А когда мы только запускали его, в саппорт пришла прекрасная жалоба:"
 tags:
   - карты
-telegram: "https://t.me/c/1697479693/274"
+telegram: "https://t.me/tarmolov_work/274"
 tracker: "BLOG-328"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/274)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/274)
 {{< /alert >}}
 
 Сейчас уже всем привычно, что в Яндекс Картах [можно включить спутниковый слой](https://yandex.ru/maps/213/moscow/search/%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%B8/). А когда мы только запускали его, в саппорт пришла прекрасная жалоба:

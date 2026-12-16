@@ -3,12 +3,12 @@ title: "Посты из канала теперь и на сайте"
 date: 2026-03-30T08:05:13+00:00
 slug: 338-posty-iz-kanala-teper-i-na-sayte
 summary: "С телеграмом сейчас проблемы: без VPN он то открывается, то нет. По слухам, в начале апреля может стать еще хуже."
-telegram: "https://t.me/c/1697479693/269"
+telegram: "https://t.me/tarmolov_work/269"
 tracker: "BLOG-338"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/269)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/269)
 {{< /alert >}}
 
 С телеграмом сейчас проблемы: без VPN он то открывается, то нет. [По слухам](https://www.rbc.ru/technology_and_media/26/02/2026/69a059719a7947a5ece8f4e4), в начале апреля может стать еще хуже.

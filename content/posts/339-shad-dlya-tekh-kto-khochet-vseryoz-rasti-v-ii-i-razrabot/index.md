@@ -5,12 +5,12 @@ slug: 339-shad-dlya-tekh-kto-khochet-vseryoz-rasti-v-ii-i-razrabot
 summary: "2,5 года назад я отвечал на вопрос подписчика: куда пойти учиться. Тогда я упомянул Школу анализа данных Яндекса — ШАД."
 tags:
   - карьера
-telegram: "https://t.me/c/1697479693/270"
+telegram: "https://t.me/tarmolov_work/270"
 tracker: "BLOG-339"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/270)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/270)
 {{< /alert >}}
 
 2,5 года назад я [отвечал](https://tarmolov.ru/posts/240-kuda-poyti-uchitsya/) на вопрос подписчика: куда пойти учиться. Тогда я упомянул Школу анализа данных Яндекса — ШАД.

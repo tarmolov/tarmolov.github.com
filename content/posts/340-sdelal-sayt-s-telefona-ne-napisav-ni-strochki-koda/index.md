@@ -5,12 +5,12 @@ slug: 340-sdelal-sayt-s-telefona-ne-napisav-ni-strochki-koda
 summary: "Неделю назад я писал, что мои посты из Telegram теперь автоматически дублируются на сайт."
 tags:
   - нейросети
-telegram: "https://t.me/c/1697479693/271"
+telegram: "https://t.me/tarmolov_work/271"
 tracker: "BLOG-340"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/271)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/271)
 {{< /alert >}}
 
 Неделю назад я [писал](https://tarmolov.ru/posts/338-posty-iz-kanala-teper-i-na-sayte/), что мои посты из Telegram теперь автоматически дублируются на сайт.

@@ -6,12 +6,12 @@ summary: "Сейчас у нас идёт полугодовое ревью и �
 tags:
   - ревью
   - лайфхаки
-telegram: "https://t.me/c/1697479693/273"
+telegram: "https://t.me/tarmolov_work/273"
 tracker: "BLOG-208"
 ---
 
 {{< alert icon="brands/telegram" >}}
-Оригинал опубликован в [Telegram](https://t.me/c/1697479693/273)
+Оригинал опубликован в [Telegram](https://t.me/tarmolov_work/273)
 {{< /alert >}}
 
 Сейчас у нас идёт [полугодовое ревью](https://tarmolov.ru/posts/13-chto-takoe-revyu/) и [калибровки](https://tarmolov.ru/posts/34-4-kalibrovki/).
