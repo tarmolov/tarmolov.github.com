@@ -113,7 +113,7 @@ Description: Depends on latest yandex-maps-ui-kukusik-static-
 
 В Яндексе было написано два [debhelper](http://ru.wikipedia.org/wiki/Debhelper):
 * `dh_versions` для замены строки `{{DEBIAN_VERSION}}` в указанных файлах или директориях
-* `dh_environment` формирует postinstall-файл, который после установки пакета проставит симлинку`current`  в конфигах в зависимости от [окружения](https://t.me/tarmolov_work/139)
+* `dh_environment` формирует postinstall-файл, который после установки пакета проставит симлинку`current`  в конфигах в зависимости от [окружения](https://tarmolov.ru/posts/222-okruzhenie-yandex-environment/)
 
 Чтобы не усложнять, я напишу упрощенную реализацию прямо в файле `rules`.
 
